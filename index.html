@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Seguridad de la Información — Beepayroll</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#0f2440;color:#fff;min-height:100vh}
+a{text-decoration:none;color:inherit}
+.container{max-width:900px;margin:0 auto;padding:40px 24px}
+header{text-align:center;padding:60px 24px 40px;background:linear-gradient(135deg,#1a365d 0%,#0f2440 60%,#1a4a2e 100%)}
+header h1{font-family:'Poppins',sans-serif;font-size:32px;font-weight:800;margin-bottom:8px}
+header p{color:#68d391;font-size:14px;font-weight:600}
+header .subtitle{color:rgba(255,255,255,.6);font-size:13px;margin-top:4px}
+.section-title{font-size:20px;font-weight:700;margin:40px 0 20px;display:flex;align-items:center;gap:10px}
+.card{background:#1a365d;border:2px solid rgba(56,161,105,.3);border-radius:14px;padding:24px;margin-bottom:16px;transition:all .3s;cursor:pointer;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(56,161,105,.2);border-color:#38a169}
+.card .badge{display:inline-block;background:#38a169;color:#fff;font-size:10px;font-weight:700;padding:3px 10px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
+.card .badge.upcoming{background:#f6ad55;color:#1a202c}
+.card h3{font-size:17px;font-weight:700;margin-bottom:6px}
+.card p{color:rgba(255,255,255,.6);font-size:13px;line-height:1.5}
+.card .date{color:rgba(255,255,255,.4);font-size:11px;margin-top:10px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:40px}
+.stat{background:rgba(56,161,105,.1);border:2px solid rgba(56,161,105,.2);border-radius:12px;padding:20px;text-align:center}
+.stat .number{font-family:'Poppins',sans-serif;font-size:28px;font-weight:800;color:#68d391}
+.stat .label{color:rgba(255,255,255,.5);font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-top:4px}
+footer{text-align:center;padding:32px 24px;border-top:1px solid rgba(255,255,255,.1);margin-top:40px}
+footer p{color:rgba(255,255,255,.4);font-size:12px}
+footer a{color:#68d391;font-weight:600}
+</style>
+</head>
+<body>
+<header>
+<div style="font-size:48px;margin-bottom:16px;">🛡️</div>
+<h1>Seguridad de la Información</h1>
+<p>Beepayroll</p>
+<p class="subtitle">Boletines, notificaciones y recursos de ciberseguridad</p>
+</header>
+<div class="container">
+<div class="stats">
+<div class="stat"><div class="number">1</div><div class="label">Boletines</div></div>
+<div class="stat"><div class="number">80</div><div class="label">Hallazgos auditados</div></div>
+<div class="stat"><div class="number">2026</div><div class="label">Programa activo</div></div>
+</div>
+<div class="section-title">📢 Boletines publicados</div>
+<a href="boletines/mfa-abril-2026.html" class="card">
+<span class="badge">Nuevo</span>
+<h3>🔐 Inicia Sesión Seguro con MFA</h3>
+<p>¿Qué es la autenticación multifactor y por qué la vamos a implementar en Beepayroll? Demo interactiva paso a paso.</p>
+<div class="date">📅 Abril 2026 · Edición #1</div>
+</a>
+<div class="section-title">📋 Próximamente</div>
+<div class="card" style="opacity:.6;cursor:default;">
+<span class="badge upcoming">Próximo</span>
+<h3>🔑 Política de Contraseñas Seguras</h3>
+<p>Cómo crear contraseñas fuertes y por qué no debes reutilizarlas.</p>
+<div class="date">📅 Mayo 2026 · Edición #2</div>
+</div>
+<div class="card" style="opacity:.6;cursor:default;">
+<span class="badge upcoming">Próximo</span>
+<h3>🎣 Cómo Identificar un Phishing</h3>
+<p>Aprende a detectar correos y mensajes falsos antes de hacer clic.</p>
+<div class="date">📅 Junio 2026 · Edición #3</div>
+</div>
+</div>
+<footer>
+<p>¿Dudas? → <a href="mailto:alexis.cervantes@beepayroll.mx">alexis.cervantes@beepayroll.mx</a></p>
+<p style="margin-top:8px;">Área de Seguridad de la Información · Beepayroll · 2026</p>
+</footer>
+</body>
+</html>

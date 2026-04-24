@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boletín MFA — Beepayroll</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0;height:100%}body{font-family:'Inter',sans-serif;background:#0f2440}.font-display{font-family:'Poppins',sans-serif}
+@keyframes slideInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.6}}
+@keyframes pulse-glow{0%,100%{box-shadow:0 0 20px rgba(56,161,105,.3)}50%{box-shadow:0 0 40px rgba(56,161,105,.6)}}
+.animate-slide{animation:slideInUp .6s ease-out forwards}
+.animate-pulse-glow{animation:pulse-glow 2s ease-in-out infinite}
+</style>
+</head>
+<body>
+<div style="max-width:1000px;margin:0 auto;background:#0f2440;">
+<header style="background:linear-gradient(135deg,#1a365d 0%,#0f2440 60%,#1a4a2e 100%);padding:40px 32px;text-align:center;">
+<div style="margin-bottom:12px;"><i data-lucide="shield" style="width:48px;height:48px;color:#38a169;"></i></div>
+<h1 class="font-display" style="color:#fff;font-size:32px;font-weight:800;margin:0 0 8px;line-height:1.2;">Inicia Sesión Seguro con MFA</h1>
+<p style="color:#68d391;font-size:13px;font-weight:600;margin:0;">Autenticación Multifactor en Beepayroll</p>
+</header>
+<main style="padding:40px 32px;">
+<section style="margin-bottom:48px;padding:40px 0;">
+<h2 style="color:#fff;font-size:28px;font-weight:700;margin:0 0 40px;text-align:center;">Ejemplo Real: Inicia Sesión en Beepayroll 🎯</h2>
+<div id="demo-container" style="background:linear-gradient(135deg,#1a365d 0%,#0f2440 50%,#1a4a2e 100%);border-radius:20px;overflow:hidden;border:2px solid rgba(56,161,105,.4);box-shadow:0 20px 60px rgba(0,0,0,.5);">
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:48px 32px;align-items:center;">
+<!-- PHONE -->
+<div style="text-align:center;">
+<div style="background:#000;border-radius:40px;padding:12px;max-width:300px;margin:0 auto;box-shadow:0 15px 50px rgba(0,0,0,.6);border:8px solid #1a1a1a;">
+<div id="phone-screen" style="background:linear-gradient(135deg,#0f2440,#1a365d);border-radius:32px;padding:24px;min-height:450px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;">
+<div id="phone-step" class="animate-slide">
+<div style="font-size:56px;margin-bottom:16px;animation:pulse 2s ease-in-out infinite;">📱</div>
+<p style="color:#68d391;font-size:11px;font-weight:800;margin:0 0 12px;text-transform:uppercase;letter-spacing:2px;">Tu Celular</p>
+<p style="color:#fff;font-size:16px;font-weight:700;margin:0 0 20px;">Abre la App</p>
+<div style="background:rgba(56,161,105,.2);border:2px solid #68d391;border-radius:12px;padding:20px;">
+<p style="color:#68d391;font-size:12px;font-weight:600;margin:0 0 4px;text-transform:uppercase;">Google Authenticator</p>
+<p style="color:rgba(255,255,255,.7);font-size:13px;margin:0;font-style:italic;">Tu Celular</p>
+</div>
+</div>
+</div>
+</div>
+<p style="color:rgba(255,255,255,.5);font-size:12px;margin:16px 0 0;font-weight:600;">📱 Dispositivo</p>
+</div>
+<!-- LAPTOP -->
+<div style="text-align:center;">
+<div style="background:#1a1a1a;border-radius:12px 12px 0 0;padding:8px;box-shadow:0 15px 50px rgba(0,0,0,.6);">
+<div style="background:#000;border-radius:8px 8px 0 0;padding:8px;display:flex;gap:4px;">
+<div style="width:8px;height:8px;background:#fc7171;border-radius:50%;"></div>
+<div style="width:8px;height:8px;background:#f6ad55;border-radius:50%;"></div>
+<div style="width:8px;height:8px;background:#68d391;border-radius:50%;"></div>
+</div>
+<div id="laptop-screen" style="background:linear-gradient(135deg,#0f2440,#1a365d);padding:32px;min-height:450px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;border-radius:0 0 8px 8px;">
+<div id="laptop-step" class="animate-slide">
+<div style="font-size:56px;margin-bottom:16px;animation:pulse 2s ease-in-out infinite;">💻</div>
+<p style="color:#63b3ed;font-size:11px;font-weight:800;margin:0 0 12px;text-transform:uppercase;letter-spacing:2px;">Tu Computadora</p>
+<p style="color:#fff;font-size:16px;font-weight:700;margin:0 0 20px;">Ingresa tu Contraseña</p>
+<div style="background:rgba(56,161,105,.2);border:2px solid #68d391;border-radius:12px;padding:20px;">
+<p style="color:#68d391;font-size:16px;font-weight:700;margin:0;letter-spacing:3px;">••••••••••</p>
+<p style="color:rgba(255,255,255,.5);font-size:11px;margin:8px 0 0;">Beepayroll Login</p>
+</div>
+</div>
+</div>
+</div>
+<div style="background:#1a1a1a;padding:8px;border-radius:0 0 12px 12px;">
+<div style="background:linear-gradient(to right,#2a2a2a,#1a1a1a,#2a2a2a);height:8px;border-radius:4px;"></div>
+</div>
+<p style="color:rgba(255,255,255,.5);font-size:12px;margin:16px 0 0;font-weight:600;">💻 Tu Computadora</p>
+</div>
+</div>
+<!-- BOTONES -->
+<div style="background:rgba(56,161,105,.15);border-top:2px solid rgba(56,161,105,.4);padding:32px;text-align:center;">
+<div id="step-explanation" style="margin-bottom:24px;min-height:60px;">
+<p style="color:#f6ad55;font-size:12px;font-weight:700;margin:0 0 8px;text-transform:uppercase;letter-spacing:1px;">PASO 1 DE 4</p>
+<p style="color:rgba(255,255,255,.85);font-size:15px;margin:0;line-height:1.6;font-weight:500;">Tu computadora pide contraseña. Tu celular espera la siguiente instrucción.</p>
+</div>
+<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+<button id="demo-btn" onclick="demoStep()" style="background:linear-gradient(135deg,#38a169,#2f855a);color:#fff;border:none;border-radius:10px;padding:14px 36px;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 4px 15px rgba(56,161,105,.3);">▶ Siguiente Paso</button>
+<button onclick="resetDemo()" style="background:rgba(255,255,255,.1);color:#fff;border:2px solid rgba(255,255,255,.2);border-radius:10px;padding:14px 36px;font-weight:700;font-size:14px;cursor:pointer;">↻ Reiniciar</button>
+</div>
+</div>
+</div>
+<!-- PROGRESS -->
+<div style="display:flex;justify-content:center;gap:12px;margin-top:32px;">
+<div id="progress-1" style="width:40px;height:8px;background:#38a169;border-radius:4px;transition:all .3s;"></div>
+<div id="progress-2" style="width:40px;height:8px;background:rgba(56,161,105,.3);border-radius:4px;transition:all .3s;"></div>
+<div id="progress-3" style="width:40px;height:8px;background:rgba(56,161,105,.3);border-radius:4px;transition:all .3s;"></div>
+<div id="progress-4" style="width:40px;height:8px;background:rgba(56,161,105,.3);border-radius:4px;transition:all .3s;"></div>
+</div>
+</section>
+<!-- COMO FUNCIONA -->
+<section style="margin-bottom:48px;padding:40px;background:linear-gradient(135deg,rgba(56,161,105,.08),rgba(99,179,237,.08));border-radius:16px;border:2px solid rgba(56,161,105,.2);">
+<h2 style="color:#fff;font-size:24px;font-weight:700;margin:0 0 32px;text-align:center;">¿Cómo Funciona? ⚙️</h2>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;">
+<div style="background:rgba(56,161,105,.1);border:2px solid #38a169;border-radius:14px;padding:28px;text-align:center;">
+<div style="background:#38a169;color:#fff;font-size:36px;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 8px 20px rgba(56,161,105,.4);">1️⃣</div>
+<h3 style="color:#fff;font-size:15px;font-weight:700;margin:0 0 12px;">Descargar App</h3>
+<p style="color:rgba(255,255,255,.75);font-size:13px;margin:0 0 12px;line-height:1.5;">Google Authenticator o Microsoft Authenticator</p>
+<div style="background:rgba(56,161,105,.15);padding:10px;border-radius:8px;border:1px solid #38a169;">
+<p style="color:#68d391;font-size:12px;font-weight:600;margin:0;">📥 Gratis en App Store</p>
+</div>
+</div>
+<div style="background:rgba(99,179,237,.1);border:2px solid #63b3ed;border-radius:14px;padding:28px;text-align:center;">
+<div style="background:#63b3ed;color:#fff;font-size:36px;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 8px 20px rgba(99,179,237,.4);">2️⃣</div>
+<h3 style="color:#fff;font-size:15px;font-weight:700;margin:0 0 12px;">Escanear QR</h3>
+<p style="color:rgba(255,255,255,.75);font-size:13px;margin:0 0 12px;line-height:1.5;">Desde la configuración de Beepayroll</p>
+<div style="background:rgba(99,179,237,.15);padding:10px;border-radius:8px;border:1px solid #63b3ed;">
+<p style="color:#90cdf4;font-size:12px;font-weight:600;margin:0;">📸 Solo 10 segundos</p>
+</div>
+</div>
+<div style="background:rgba(246,173,85,.1);border:2px solid #f6ad55;border-radius:14px;padding:28px;text-align:center;">
+<div style="background:#f6ad55;color:#1a202c;font-size:36px;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 8px 20px rgba(246,173,85,.4);">3️⃣</div>
+<h3 style="color:#fff;font-size:15px;font-weight:700;margin:0 0 12px;">Ingresar Código</h3>
+<p style="color:rgba(255,255,255,.75);font-size:13px;margin:0 0 12px;line-height:1.5;">6 dígitos al iniciar sesión</p>
+<div style="background:rgba(246,173,85,.15);padding:10px;border-radius:8px;border:1px solid #f6ad55;">
+<p style="color:#f6ad55;font-size:12px;font-weight:600;margin:0;">⏱️ Cambia cada 30 seg</p>
+</div>
+</div>
+</div>
+<!-- FORMULA -->
+<div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-top:32px;flex-wrap:wrap;">
+<div style="background:rgba(56,161,105,.15);border:2px solid #38a169;border-radius:10px;padding:14px 20px;">
+<p style="color:#68d391;font-size:12px;font-weight:700;margin:0;text-transform:uppercase;">🔐 Contraseña</p>
+</div>
+<div style="color:#38a169;font-size:24px;font-weight:700;">+</div>
+<div style="background:rgba(99,179,237,.15);border:2px solid #63b3ed;border-radius:10px;padding:14px 20px;">
+<p style="color:#63b3ed;font-size:12px;font-weight:700;margin:0;text-transform:uppercase;">🔢 Código OTP</p>
+</div>
+<div style="color:#38a169;font-size:24px;font-weight:700;">=</div>
+<div style="background:linear-gradient(135deg,#38a169,#2f855a);border-radius:10px;padding:14px 20px;box-shadow:0 8px 20px rgba(56,161,105,.3);">
+<p style="color:#fff;font-size:12px;font-weight:700;margin:0;text-transform:uppercase;">🔓 Acceso Seguro</p>
+</div>
+</div>
+</section>
+<!-- CTA FINAL -->
+<section style="background:linear-gradient(135deg,rgba(56,161,105,.2),rgba(99,179,237,.1));border:2px solid #38a169;border-radius:16px;padding:40px;text-align:center;">
+<div style="font-size:56px;margin-bottom:16px;">✅</div>
+<h3 style="color:#fff;font-size:20px;font-weight:700;margin:0 0 12px;">Estamos listos para configurar</h3>
+<p style="color:rgba(255,255,255,.75);font-size:15px;margin:0 0 16px;line-height:1.6;">Te enviaremos la fecha exacta con instrucciones paso a paso. No hay cambios en tu flujo de trabajo 🎯</p>
+<p style="color:#68d391;font-size:13px;font-weight:600;margin:0;">¿Dudas? Contacta al área de Seguridad</p>
+</section>
+</main>
+<footer style="border-top:1px solid rgba(255,255,255,.1);padding:24px 32px;text-align:center;margin-top:40px;">
+<p style="color:rgba(255,255,255,.5);font-size:12px;margin:0 0 4px;">¿Dudas? Contacta al área de Seguridad</p>
+<p style="color:#68d391;font-size:13px;font-weight:600;margin:0;">alexis.cervantes@beepayroll.mx</p>
+<p style="color:rgba(255,255,255,.35);font-size:11px;margin:12px 0 0;border-top:1px solid rgba(255,255,255,.1);padding-top:12px;">Área de Seguridad de la Información · Beepayroll | Abril 2026</p>
+</footer>
+</div>
+<script>
+lucide.createIcons();
+var demoSteps=[
+{step:1,phone:"📱 Esperando",laptop:"🔐 Ingresa Contraseña",phoneContent:"Abre el Authenticator",laptopContent:"Escribe tu contraseña",phoneColor:"#90cdf4",laptopColor:"#68d391",explanation:"Tu computadora pide contraseña. Tu celular espera la siguiente instrucción."},
+{step:2,phone:"✅ Autenticador Abierto",laptop:"⏳ Código Detectado",phoneContent:"427538",laptopContent:"Enviando código...",phoneColor:"#f6ad55",laptopColor:"#f6ad55",explanation:"Tu celular muestra un código único de 6 dígitos que cambia cada 30 segundos."},
+{step:3,phone:"🔢 Código Confirmado",laptop:"✅ Verifica el Código",phoneContent:"427538 verificado",laptopContent:"Ingresa el código aquí",phoneColor:"#68d391",laptopColor:"#63b3ed",explanation:"Copias el código de tu celular e ingresas en Beepayroll. La computadora verifica que es correcto."},
+{step:4,phone:"🎉 ¡Acceso Concedido!",laptop:"🔓 ¡Sesión Iniciada!",phoneContent:"Sesión segura",laptopContent:"Bienvenido a Beepayroll",phoneColor:"#68d391",laptopColor:"#68d391",explanation:"¡Listo! Entraste de forma segura. El MFA completó su trabajo protegiendo tu cuenta."}
+];
+var currentDemoStep=0;
+function demoStep(){
+if(currentDemoStep>=demoSteps.length){currentDemoStep=0;document.getElementById('demo-btn').textContent='▶ Siguiente Paso';}
+var s=demoSteps[currentDemoStep];
+var ph=document.getElementById('phone-step');
+var lp=document.getElementById('laptop-step');
+ph.classList.remove('animate-slide');lp.classList.remove('animate-slide');
+void ph.offsetWidth;void lp.offsetWidth;
+ph.classList.add('animate-slide');lp.classList.add('animate-slide');
+ph.innerHTML='<div style="font-size:56px;margin-bottom:16px;animation:pulse 2s ease-in-out infinite;">📱</div><p style="color:#68d391;font-size:11px;font-weight:800;margin:0 0 8px;text-transform:uppercase;letter-spacing:2px;">TU CELULAR</p><p style="color:'+s.phoneColor+';font-size:14px;font-weight:700;margin:0 0 20px;">'+s.phone+'</p><div style="background:rgba(255,255,255,.1);border:2px solid '+s.phoneColor+';border-radius:12px;padding:20px;"><p style="color:'+s.phoneColor+';font-size:15px;font-weight:600;margin:0;">'+s.phoneContent+'</p></div>';
+lp.innerHTML='<div style="font-size:56px;margin-bottom:16px;animation:pulse 2s ease-in-out infinite;">💻</div><p style="color:#63b3ed;font-size:11px;font-weight:800;margin:0 0 8px;text-transform:uppercase;letter-spacing:2px;">TU COMPUTADORA</p><p style="color:'+s.laptopColor+';font-size:14px;font-weight:700;margin:0 0 20px;">'+s.laptop+'</p><div style="background:rgba(255,255,255,.1);border:2px solid '+s.laptopColor+';border-radius:12px;padding:20px;"><p style="color:'+s.laptopColor+';font-size:15px;font-weight:600;margin:0;">'+s.laptopContent+'</p></div>';
+document.getElementById('step-explanation').innerHTML='<p style="color:#f6ad55;font-size:12px;font-weight:700;margin:0 0 8px;text-transform:uppercase;letter-spacing:1px;">PASO '+s.step+' DE 4</p><p style="color:rgba(255,255,255,.85);font-size:15px;margin:0;line-height:1.6;font-weight:500;">'+s.explanation+'</p>';
+for(var i=1;i<=4;i++){document.getElementById('progress-'+i).style.background=i<=s.step?'#38a169':'rgba(56,161,105,.3)';}
+currentDemoStep++;
+if(currentDemoStep>=demoSteps.length){document.getElementById('demo-btn').textContent='↻ Reiniciar Demo';}
+}
+function resetDemo(){
+currentDemoStep=0;
+document.getElementById('demo-btn').textContent='▶ Siguiente Paso';
+document.getElementById('phone-step').innerHTML='<div style="font-size:56px;margin-bottom:16px;animation:pulse 2s ease-in-out infinite;">📱</div><p style="color:#68d391;font-size:11px;font-weight:800;margin:0 0 12px;text-transform:uppercase;letter-spacing:2px;">Tu Celular</p><p style="color:#fff;font-size:16px;font-weight:700;margin:0 0 20px;">Abre la App</p><div style="background:rgba(56,161,105,.2);border:2px solid #68d391;border-radius:12px;padding:20px;"><p style="color:#68d391;font-size:12px;font-weight:600;margin:0 0 4px;text-transform:uppercase;">Google Authenticator</p><p style="color:rgba(255,255,255,.7);font-size:13px;margin:0;font-style:italic;">Tu Celular</p></div>';
+document.getElementById('laptop-step').innerHTML='<div style="font-size:56px;margin-bottom:16px;animation:pulse 2s ease-in-out infinite;">💻</div><p style="color:#63b3ed;font-size:11px;font-weight:800;margin:0 0 12px;text-transform:uppercase;letter-spacing:2px;">Tu Computadora</p><p style="color:#fff;font-size:16px;font-weight:700;margin:0 0 20px;">Ingresa tu Contraseña</p><div style="background:rgba(56,161,105,.2);border:2px solid #68d391;border-radius:12px;padding:20px;"><p style="color:#68d391;font-size:16px;font-weight:700;margin:0;letter-spacing:3px;">••••••••••</p><p style="color:rgba(255,255,255,.5);font-size:11px;margin:8px 0 0;">Beepayroll Login</p></div>';
+for(var i=1;i<=4;i++){document.getElementById('progress-'+i).style.background=i===1?'#38a169':'rgba(56,161,105,.3)';}
+document.getElementById('step-explanation').innerHTML='<p style="color:#f6ad55;font-size:12px;font-weight:700;margin:0 0 8px;text-transform:uppercase;letter-spacing:1px;">PASO 1 DE 4</p><p style="color:rgba(255,255,255,.85);font-size:15px;margin:0;line-height:1.6;font-weight:500;">Tu computadora pide contraseña. Tu celular espera la siguiente instrucción.</p>';
+}
+</script>
+</body>
+</html>
